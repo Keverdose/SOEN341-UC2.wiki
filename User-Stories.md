@@ -1,0 +1,25 @@
+## Sprints
+* Sprint #1
+* Sprint #2
+* Sprint #3
+* Sprint #4
+
+## Sprint 2; User Stories
+
+### Creating sign up/log in interface
+* As a new person on the website, I want to be able to create a profile, as well as sign back in if I already have an account.
+
+### Able to edit user's profile with security
+* As a user, I would like to be able to change my password at any time.
+
+### Create, edit, delete posts
+* As a user, I want to be able to create, edit and delete my posts.
+
+### Able to comment on a post with an answer
+* As a user, I want to be able to answer questions that I have expertise in to help others.
+
+### Check all the posts that user is linked with.
+* As a user, I want a collection of all of my posts and replies to posts that I am related to so that I can quickly access them.
+
+### Able to vote upon an answer
+* As a user I would like other people to be able to rate what they think is the best answer, so that I can test it first and then I would like to say which answer worked for me since it might not be the one with the highest rating.
