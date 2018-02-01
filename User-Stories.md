@@ -6,10 +6,10 @@
 
 ## Sprint 2; User Stories
 
-### Creating sign up/log in interface
+### [Creating sign up/log in interface](#30)
 * As a new person on the website, I want to be able to create a profile, as well as sign back in if I already have an account.
 
-### Able to edit user's profile with security
+### [Able to edit user's profile with security]
 * As a user, I would like to be able to change my password at any time.
 
 ### Create, edit, delete posts
