@@ -8,7 +8,7 @@ This is the repository for GROUP UC2 for Winter 2018 SOEN 341. The project invol
 | Daniel Minkin       | `dminkin`                | 40000000    |
 | Kevin Ye            | `Keverdose`              | 40000926    |
 | Line Ghanem         | `LineG`                  | 27280076    |
-| Marc-antoine Dubé   | `marcantoine1`           | 40000000    |
+| Marc-antoine Dubé   | `marcantoine1`           | 40001791    |
 | Nadelina Georgieva  | `nadelinageorgieva`      | 40000000    |
 | Rob Drury           | `RjDrury`                | 40005181    |
 | Tyler Delaportas    | `TDDEL`                  | 40000000    |
