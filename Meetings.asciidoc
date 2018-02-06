@@ -1,0 +1,64 @@
+*Meeting # 1*
+
+Date: January 17th, 2018 a 10:00 am FG building
+
+Participants: All team members
+
+Discussion: This meeting was the first one after our teams had been assigned. We introduced each other and discussed past coding experience. During this meeting we also decided that the language used for this project would be php.
+
+
+*Meeting # 2*
+
+Date: January 19th, 2018 at 13:30 pm Hall Building
+
+Participants: All team members
+
+Discussion: This meeting was during the tutorial, after the introduction on GitHub we met with out teammates and the teams were re-arranged since some students had dropped out, so we had 2 new team members that joined us. Furthermore, we also decided that as means for communication we would use “Slack” which is a chat application. With this application we can have different discussion channels based on what issues we are working on such as: frontend, backend, testing and documentation. Finally, at the end of our meeting Kevin advised us that he will set up a git repository and we chose him as our team leader.
+
+
+*Meeting # 3*
+
+Date: January 24th, 2018 at 10:00am FG Building
+
+Participants: All team members
+
+Discussion: The scrum master(Kevin) had already set up the GitHub Repository and invited all of us. When we met this time, we discussed the framework. We decided that we will use Laravel. We each did our pull requests on GitHub and we also started thinking of some features to have on our website.
+
+*Meeting # 4* 
+
+Date: January 24th, 2018 at 10:05am Hall Building
+
+Participants: All team members
+
+Discussion: During the meeting we all set up our environment on our own computers. We installed composer that works in conjunction with Laravel as well as php and Laravel. Kevin introduced us to one of his friends which already knew some Laravel. He gave us a tutorial on how to locate information on the Laravel website and how to create user logins. During this meeting we discussed some of the important key feature that our website should have such as login profile, being able to create posts and answer posts and finally being able to rate posts. We also assigned different task to each team members. We all went to the tutorial after our meeting and we were advised by the TA that we already had completed the tasks required for the first sprint. 
+
+*Meeting # 5*
+
+Date: January 30th, 2018 discussion on slack
+
+Daniel suggested that to track our user stories we could use waffle.io and we decided to use it since it also has nice burndown charts that will help us track the progress of each sprint.
+
+*Meeting # 6*
+
+Date: February 1st,2018 discussion on slack
+
+On this day we each posted a user story that we though would be an important one for our next sprint. 
+Here is a list of some of the user stories:
+
+•	As an admin, I would like to be able to ban people for offensive behaviour.
+
+•	As a user, I want to be able to flag a question for inappropriate content. (edited)
+
+•	As a user, I want to sort posts by answered/unanswered so if I’m looking to help someone I can easily see opened questions or find an answer to a problem I didn’t know I had
+Kevin had issues assigned to all of us under the GitHub “Issues” tab.
+
+
+*Meeting # 7*
+
+Date: February 2nd, 2018 12:00 pm Hall Building
+
+Participants: All team members
+
+We met to discuss how the front of our web page would look like. We all agreed on using Concordia colors red burgundy, yellow and black. We also made a little sketch on how the home page would look like.
+After our meeting we met with the TA and we delivered sprint 1 on which we got 5/5. 
+
