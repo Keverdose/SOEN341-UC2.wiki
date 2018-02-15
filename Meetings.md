@@ -1,0 +1,134 @@
+# Sprint #1
+
+**Meeting # 1**
+
+*Topic:* 
+* Introducing each other to the team
+
+`Date:` January 17th, 2018 - FG building
+
+`Time:` **10:00 - 10:15 am**
+
+Participants: All team members
+
+Discussion: This meeting was the first one after our teams had been assigned. We introduced each other and discussed past coding experience. During this meeting we also decided that the language used for this project would be php.
+
+
+**Meeting # 2**
+
+*Topic:* 
+* Choosing environment
+* Choosing Team Leader
+
+`Date:` January 19th, 2018 - Hall building
+
+`Time:` **13:30 - 14:30 pm**
+
+Participants: All team members
+
+Discussion: This meeting was during the tutorial, after the introduction on GitHub we met with out teammates and the teams were re-arranged since some students had dropped out, so we had 2 new team members that joined us. Furthermore, we also decided that as means for communication we would use “Slack” which is a chat application. With this application we can have different discussion channels based on what issues we are working on such as: frontend, backend, testing and documentation. Finally, at the end of our meeting Kevin advised us that he will set up a git repository and we chose him as our team leader.
+
+**Meeting # 3**
+
+*Topic:* 
+* Learning Git
+* Create repository 
+* Creating pull requests
+
+`Date:` January 24th, 2018 - FG building
+
+`Time:` **10:00 - 10:20 am**
+
+Participants: All team members
+
+Discussion: The scrum master(Kevin) had already set up the GitHub Repository and invited all of us. When we met this time, we discussed the framework. We decided that we will use Laravel. We each did our pull requests on GitHub and we also started thinking of some features to have on our website.
+
+**Meeting # 4** 
+
+*Topic:* 
+* Setting up environment
+* Separate task for sprint 2
+* Think of features
+
+`Date:` January 24th, 2018 - Hall Building
+
+`Time:` **10:15 - 11:45 am**
+
+Participants: All team members
+
+Discussion: During the meeting we all set up our environment on our own computers. We installed composer that works in conjunction with Laravel as well as php and Laravel. During this meeting we discussed some of the important key feature that our website should have such as login profile, being able to create posts and answer posts and finally being able to rate posts. We also assigned different task to each team members.
+
+**Meeting # 5**
+
+*Topic:*
+* Make sure everyone is up to date
+* Create an issue board
+* Have user story ready
+
+`Date:` January 30th, 2018 - on slack
+
+`Time:` **6:15 - 6:45 pm**
+
+Daniel suggested that to track our user stories we could use waffle.io and we decided to use it since it also has nice burndown charts that will help us track the progress of each sprint.
+
+# Sprint #2
+
+**Meeting # 6**
+
+*Topic:*
+* Front-end technology
+* Integrating database
+
+`Date:` February 2nd, 2018 12:00 pm Hall Building
+
+`Time:` **12:00 - 1:15 pm** Hall Building
+
+Participants: All team members
+
+We met to discuss how the front of our web page would look like. We all agreed on using Bootstrap technology to facilitate the front-end workload. We discussed on making a simple and clean project, while calling our project "StackUnderflow". This is an homage to the original website which we are trying to make.
+
+After the meeting, we met up with our T.A. to ask questions about our working project.
+
+**Meeting # 7**
+
+*Topic:*
+* Discuss continuous integration
+* Set up a theme for website
+
+`Date:` February 7, 2018 - FG Building
+
+`Time:` **10:00 - 10:20 am** 
+
+Participants: All team members
+
+We met to discuss how the front of our web page would look like. We all agreed on using Concordia's colors; red burgundy, yellow and black. We also made a little sketch on how the home page would look like.
+
+**Meeting # 8**
+
+*Topic:*
+* Bug fixes of laravel
+* Choosing the database
+* Coming up with issues for sprint #3
+
+`Date:` February 9, 2018 - FG Building
+
+`Time:` **10:00 - 11:45 am** 
+
+Participants: All team members
+
+After working on the project, we ran into simple bugs. We met up to discuss these bugs and to fix them together. We also discussed on which database to choose and to integrate it for our sprint #3, Instead of using SQLite which is a local database. We also discussed about further features to implement on the website for sprint #3.
+
+
+**Meeting # 9**
+
+*Topic:*
+* Discussion of software documentation
+* Waffle.io
+
+`Date:` February 9, 2018 - FG Building
+
+`Time:` **10:00 - 10:20 am** 
+
+Participants: All team members
+
+To facilitate documentation, we've chosen to use Waffle.io which is a project-management tool that integrates with github. This allows us to easily set story points for the user stories, and to also manage the backlog, in-progress, done issues that we want to complete for the current sprint. It also provides nice burn-down charts that will give us a good feedback on how we're doing with the project.
