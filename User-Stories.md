@@ -9,9 +9,6 @@
 ### [Creating sign up/log in interface](https://github.com/Keverdose/SOEN341-UC2/issues/30)
 * As a new person on the website, I want to be able to create a profile, as well as sign back in if I already have an account.
 
-### [Able to edit user's profile with security](https://github.com/Keverdose/SOEN341-UC2/issues/31)
-* As a user, I would like to be able to change my password at any time.
-
 ### [Create, edit, delete posts](https://github.com/Keverdose/SOEN341-UC2/issues/27)
 * As a user, I want to be able to create, edit and delete my posts.
 
@@ -20,6 +17,15 @@
 
 ### [Check all the posts that user is linked with](https://github.com/Keverdose/SOEN341-UC2/issues/32)
 * As a user, I want a collection of all of my posts and replies to posts that I am related to so that I can quickly access them.
+
+
+
+
+
+## Sprint 3; User Stories
+
+### [Able to edit user's profile with security](https://github.com/Keverdose/SOEN341-UC2/issues/31)
+* As a user, I would like to be able to change my password at any time.
 
 ### [Able to vote upon an answer](https://github.com/Keverdose/SOEN341-UC2/issues/24)
 * As a user I would like other people to be able to rate what they think is the best answer, so that I can test it first and then I would like to say which answer worked for me since it might not be the one with the highest rating.
