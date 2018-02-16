@@ -37,5 +37,5 @@
 ### [Able to select correct answer](https://github.com/Keverdose/SOEN341-UC2/issues/31)
 * As a user and an author of a post, I would like to be able to select which answer fixed my issue.
 
-### [Able navigate through sidebar](https://github.com/Keverdose/SOEN341-UC2/issues/51)
+### [Navigate through sidebar](https://github.com/Keverdose/SOEN341-UC2/issues/51)
 * As a user , I would like to have a sidebar that would help me navigate to related posts.
