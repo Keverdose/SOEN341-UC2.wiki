@@ -27,11 +27,11 @@
 ### [Able to edit user's profile with security](https://github.com/Keverdose/SOEN341-UC2/issues/31)
 * As a user, I would like to be able to change my password at any time.
 
-### [Able to recover password](https://github.com/Keverdose/SOEN341-UC2/issues/31)
+### [Able to recover password](https://github.com/Keverdose/SOEN341-UC2/issues/48)
 * As a user, I would like to be able to recover my password.
 
 
-### [Able to vote upon an answer](https://github.com/Keverdose/SOEN341-UC2/issues/24)
+### [Able to vote upon an answer](https://github.com/Keverdose/SOEN341-UC2/issues/40)
 * As a user I would like other people to be able to rate what they think is the best answer, so that I can test it first and then I would like to say which answer worked for me since it might not be the one with the highest rating.
 
 ### [Able to select correct answer](https://github.com/Keverdose/SOEN341-UC2/issues/31)
