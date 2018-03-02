@@ -4,7 +4,7 @@ This is the repository for GROUP UC2 for Winter 2018 SOEN 341. The project invol
 # Team Members
 | Names               | GitHub username          | Student ID  |
 | ------------------- |:------------------:      | -----------:|
-| Conor Geoghegan     | `CogNoman`               | 40000000    |
+| Conor Geoghegan     | `CogNoman`               | 40032571    |
 | Daniel Minkin       | `dminkin`                | 27630190    |
 | Kevin Ye            | `Keverdose`              | 40000926    |
 | Line Ghanem         | `LineG`                  | 27280076    |
