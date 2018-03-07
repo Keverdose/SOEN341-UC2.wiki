@@ -186,4 +186,4 @@ Discussion: During this meeting we discussed our progress and created new branch
 
 Participants: All team members
 
-Discussion: This meeting was online as we had some issues that didn't pass the Travis CI tests, so we discussed on how to fix them. We also discussed merge conflicts and github.
+Discussion: This meeting was online as we had some issues with our posts categories that didn't pass the Travis CI tests, so we discussed on how to fix them. We also discussed merge conflicts and github.
