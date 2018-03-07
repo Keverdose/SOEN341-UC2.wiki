@@ -8,4 +8,6 @@
 
 # Breakdown Chart Sprint #3
 
+[[images/Sprint3.png]]
+
 # Breakdown Chart Sprint #4
