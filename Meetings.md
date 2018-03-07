@@ -152,7 +152,7 @@ Discussion: During this meeting we all gave in ideas on user stories to implemen
 **Meeting # 11**
 
 *Topic:* 
-* User stories for sprint #3
+* Solved posts
 
 `Date:` February 20th, 2018 - Slack
 
@@ -161,3 +161,29 @@ Discussion: During this meeting we all gave in ideas on user stories to implemen
 Participants: All team members
 
 Discussion: Discussion online to decide on how what to expect when a question is answered and a post is solved. We decided that once a post is resolved it would be marked as solved. We should still be able to comment on it and the user can reopen a post even after it's marked as solved.
+
+**Meeting # 12**
+
+*Topic:* 
+* Discuss progress and divide work into smaller tasks
+
+`Date:` March 2nd, 2018 - Hall Building
+
+`Time:` **11:00am - 13:20pm**
+
+Participants: All team members
+
+Discussion: During this meeting we discussed our progress and created new branches on which each person would work on. We also added some tasks that were more specific as dividing the front-end work into: navigation bar, side bar and multiple pages. Then we assigned specific people to implement each task. During this meeting each one of was was working on implementing their own parts and we discussed issues when they arose.
+
+**Meeting # 13**
+
+*Topic:* 
+* Issues resolution
+
+`Date:` March 5th, 2018 - Slack
+
+`Time:` **2:00pm - 10:30pm**
+
+Participants: All team members
+
+Discussion: This meeting was online as we had some issues that didn't pass the Travis CI tests, so we discussed on how to fix them. We also discussed merge conflicts and github.
