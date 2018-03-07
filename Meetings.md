@@ -141,10 +141,23 @@ To facilitate documentation, we've chosen to use Waffle.io which is a project-ma
 *Topic:* 
 * User stories for sprint #3
 
-`Date:` February 23rd, 2018 - FG building
+`Date:` February 16th, 2018 - Hall building
 
-`Time:` **10:00 - 10:15 am**
+`Time:` **10:00 - 11:00 am**
 
 Participants: All team members
 
 Discussion: During this meeting we all gave in ideas on user stories to implement and how they can be split into different tasks. The tasks are displayed on the GitHub page as issues that are assigned to the each team member. This time the user stories were related to the navigational aspect of the website(front-end), editing the account profile as well as rating a comment.
+
+**Meeting # 11**
+
+*Topic:* 
+* User stories for sprint #3
+
+`Date:` February 20th, 2018 - Slack
+
+`Time:` **7:30pm - 10:30 pm**
+
+Participants: All team members
+
+Discussion: Discussion online to decide on how what to expect when a question is answered and a post is solved. We decided that once a post is resolved it would be marked as solved. We should still be able to comment on it and the user can reopen a post even after it's marked as solved.
