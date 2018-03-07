@@ -125,10 +125,26 @@ After working on the project, we ran into simple bugs. We met up to discuss thes
 * Discussion of software documentation
 * Waffle.io
 
-`Date:` February 9, 2018 - FG Building
+`Date:` February 14, 2018 - FG Building
 
 `Time:` **10:00 - 10:20 am** 
 
 Participants: All team members
 
 To facilitate documentation, we've chosen to use Waffle.io which is a project-management tool that integrates with github. This allows us to easily set story points for the user stories, and to also manage the backlog, in-progress, done issues that we want to complete for the current sprint. It also provides nice burn-down charts that will give us a good feedback on how we're doing with the project.
+
+# Sprint #3
+
+
+**Meeting # 10**
+
+*Topic:* 
+* User stories for sprint #3
+
+`Date:` February 23rd, 2018 - FG building
+
+`Time:` **10:00 - 10:15 am**
+
+Participants: All team members
+
+Discussion: During this meeting we all gave in ideas on user stories to implement and how they can be split into different tasks. The tasks are displayed on the GitHub page as issues that are assigned to the each team member. This time the user stories were related to the navigational aspect of the website(front-end), editing the account profile as well as rating a comment.
