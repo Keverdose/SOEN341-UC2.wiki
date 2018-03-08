@@ -79,9 +79,9 @@ Daniel suggested that to track our user stories we could use waffle.io and we de
 * Front-end technology
 * Integrating database
 
-`Date:` February 2nd, 2018 12:00 pm Hall Building
+`Date:` February 2nd, 2018 - Hall Building
 
-`Time:` **12:00 - 1:15 pm** Hall Building
+`Time:` **12:00 - 1:15 pm**
 
 Participants: All team members
 
@@ -187,3 +187,34 @@ Discussion: During this meeting we discussed our progress and created new branch
 Participants: All team members
 
 Discussion: This meeting was online as we had some issues with our posts categories that didn't pass the Travis CI tests, so we discussed on how to fix them. We also discussed merge conflicts and github.
+
+**Meeting # 14**
+
+*Topic:*
+* Implementing integration tests
+* Coming up with user stories for Sprint #4
+* Creating Block diagrams and database architecture
+
+`Date:` March 7th, 2018 - FG Building
+
+`Time:` **10:00am - 10:45am**
+
+Participants: All team members
+
+We met to discuss how integration tests were to be implemented, as well as dicussion what user stories to implement for sprint #4. To facilitate the envision of our database, we also drew up with the block diagram and database architecture. The goal of the meeting was achieved.
+
+# Sprint #4
+
+**Meeting # 15**
+
+*Topic:*
+* Placeholder
+
+`Date:` March 7th, 2018 - FG Building
+
+`Time:` **10:00am - 10:45am**
+
+Participants: All team members
+
+Placeholder 
+

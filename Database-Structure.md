@@ -28,3 +28,4 @@ If the user wishes to edit a post that he/she had earlier posted, this is possib
 
 If the user wishes to edit a comment that he/she had earlier posted, this is possible by first opening the post to which the comment is associated by clicking on the Post's Title. Once opened the system verifies if the current user is the author of anything that is displayed. If true then the user will have a button "Edit" that they can select under each comment that they had made. This button directs the user to an edit page and will allow them to change the body of the comment. Once the user finishes editing and wishes to submit, the user can click on the "Submit" button which will search for the correct comment in the database and update the respective field. It will then automatically redirect the user to the one post viewing of the post to which the comment that was just edited is associated.
 
+[[images/database/dbschema.png]]
