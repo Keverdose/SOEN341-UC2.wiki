@@ -43,15 +43,15 @@
 
 ## Sprint 4; User Stories
 
-### [Able to edit user's profile with security](https://github.com/Keverdose/SOEN341-UC2/issues/31)
+### [Edit Profile](https://github.com/Keverdose/SOEN341-UC2/issues/31)
 * As a user, edit my profile at anytime.
 
 
-### [Able to edit user's profile with security](https://github.com/Keverdose/SOEN341-UC2/issues/51)
+### [Sidebar](https://github.com/Keverdose/SOEN341-UC2/issues/51)
 * As a user, I would like to have a sidebar when I am viewing a post, so that I can see other posts that are related to the current post I'm viewing.
 
 
-### [Able to edit user's profile with security](https://github.com/Keverdose/SOEN341-UC2/issues/68)
+### [Navbar searchbar](https://github.com/Keverdose/SOEN341-UC2/issues/68)
 * As a user, I would like to search through the posts with a search bar on the navbar as opposed to scrolling through them all.
 
 
