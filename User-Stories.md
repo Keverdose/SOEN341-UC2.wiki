@@ -54,8 +54,8 @@
 ### [Navbar Searchbar](https://github.com/Keverdose/SOEN341-UC2/issues/68)
 * As a user, I would like to search through the posts with a search bar on the navbar as opposed to scrolling through them all.
 
-### [Sort Top Posts](https://github.com/Keverdose/SOEN341-UC2/issues/68)
-* As a user, I would like to sort the top rated posts.
+### [Sort Posts](https://github.com/Keverdose/SOEN341-UC2/issues/69)
+* As a user, I would like to sort the posts by their category or by the highest rated posts
 
 
 
