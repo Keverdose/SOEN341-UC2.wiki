@@ -44,15 +44,24 @@
 ## Sprint 4; User Stories
 
 ### [Edit Profile](https://github.com/Keverdose/SOEN341-UC2/issues/31)
-* As a user, edit my profile at anytime.
+* As a user, I'd like to edit my profile at anytime.
 
 
 ### [Sidebar](https://github.com/Keverdose/SOEN341-UC2/issues/51)
 * As a user, I would like to have a sidebar when I am viewing a post, so that I can see other posts that are related to the current post I'm viewing.
 
 
-### [Navbar searchbar](https://github.com/Keverdose/SOEN341-UC2/issues/68)
+### [Navbar Searchbar](https://github.com/Keverdose/SOEN341-UC2/issues/68)
 * As a user, I would like to search through the posts with a search bar on the navbar as opposed to scrolling through them all.
+
+### [Sort Top Posts](https://github.com/Keverdose/SOEN341-UC2/issues/68)
+* As a user, I would like to sort the top rated posts.
+
+
+
+
+
+
 
 
 
