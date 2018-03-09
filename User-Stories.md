@@ -39,3 +39,10 @@
 
 ### [Navigate website](https://github.com/Keverdose/SOEN341-UC2/issues/51)
 * As a user , I would like to have a sidebar that would help me navigate to related posts.
+
+
+## Sprint 4; User Stories
+
+### [Able to edit user's profile with security](https://github.com/Keverdose/SOEN341-UC2/issues/31)
+* As a user, edit my profile at anytime.
+
