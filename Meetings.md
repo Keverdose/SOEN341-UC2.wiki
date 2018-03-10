@@ -216,5 +216,5 @@ We met to discuss how integration tests were to be implemented, as well as dicus
 
 Participants: All team members
 
-We met to see the progress of our work and discus how we are going to implement the user stories and we also organized the order of our issues since we have front-end and back-end developers so we made a schedule on what should implemented first.
+We met to see the progress of our work and discuss the way that we are going to implement the user stories spoke of in our previous meeting. We also organized the order of our issues since we have front-end and back-end developers so we made a schedule on what should implemented first.
 
