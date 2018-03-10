@@ -208,13 +208,13 @@ We met to discuss how integration tests were to be implemented, as well as dicus
 **Meeting # 15**
 
 *Topic:*
-* Placeholder
+* Discuss schedule
 
-`Date:` March 7th, 2018 - FG Building
+`Date:` March 10th, 2018 - FG Building
 
 `Time:` **10:00am - 10:45am**
 
 Participants: All team members
 
-Placeholder 
+We met to see the progress of our work and discus how we are going to implement the user stories and we also organized the order of our issues since we have front-end and back-end developers so we made a schedule on what should implemented first.
 
