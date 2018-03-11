@@ -12,13 +12,16 @@ Steps to achieve end goal
 Actual results / PASS or FAIL
 
 # Sprint #1
-
+Acceptance Test #30: Login and signup
+![Acceptance Test 30: Login and signup](http://cognoman.com/su/acceptancetests/Acceptance_Test_30_Login_and_signup.png)
 
 # Sprint #2
-
+Acceptance Test #32: create page to show posts comments
+![Acceptance Test 32: create page to show posts comments](http://cognoman.com/su/acceptancetests/Acceptance_Test_32_create_page_to_show_posts_comments.png)
 
 # Sprint #3
-
+Acceptance Test #27: edit posts comments
+![Acceptance Test 27: edit posts comments](http://cognoman.com/su/acceptancetests/Acceptance_Test_27_edit_posts_comments.png)
 
 # Sprint #4
 
