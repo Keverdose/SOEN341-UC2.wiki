@@ -210,7 +210,7 @@ We met to discuss how integration tests were to be implemented, as well as dicus
 *Topic:*
 * Discuss schedule
 
-`Date:` March 10th, 2018 - FG Building
+`Date:` March 9th, 2018 - Hall Building
 
 `Time:` **10:00am - 12:00pm**
 
@@ -218,3 +218,37 @@ Participants: All team members
 
 We met to see the whole progress of our project and discuss the way that we are going to implement the user stories we spoke of in our previous meeting. We also organized the order of our issues since we have front-end and back-end developers so we made a schedule on what should implemented first. We also started working on the new issues assigned to each one of us.
 
+*Topic:*
+* Discuss completed work
+
+`Date:` March 14th, 2018 - FG Building
+
+`Time:` **10:00am - 10:05**
+
+Participants: All team members
+
+We briefely met to see the progress of everyones' task.
+
+*Topic:*
+* Front-end
+* Logo creation
+* Seach bar
+
+`Date:` March 16th, 2018 - FG Building
+
+`Time:` **10:00am - 13:00**
+
+Participants: All team members
+
+Durring this meeting we decided on some front-end features and Daniel implement the seach bar. Afterwards, Connor created the logo for the website and a favicon. We also clarified on how we will implement tags and categories.
+
+*Topic:*
+* Progress
+
+`Date:` March 21st, 2018 - FG Building
+
+`Time:` **10:00am - 10:05**
+
+Participants: All team members
+
+We quickly disscussed the overall project, we only needed to finallise small parts and add meeting meeting minutes for this
