@@ -229,7 +229,7 @@ We met to see the whole progress of our project and discuss the way that we are 
 
 Participants: All team members
 
-We briefely met to see the progress of everyones' task.
+We briefely met to see the progress of everyones' tasks.
 
 **Meeting # 17**
 
