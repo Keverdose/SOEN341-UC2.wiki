@@ -218,6 +218,8 @@ Participants: All team members
 
 We met to see the whole progress of our project and discuss the way that we are going to implement the user stories we spoke of in our previous meeting. We also organized the order of our issues since we have front-end and back-end developers so we made a schedule on what should implemented first. We also started working on the new issues assigned to each one of us.
 
+**Meeting # 16**
+
 *Topic:*
 * Discuss completed work
 
@@ -228,6 +230,8 @@ We met to see the whole progress of our project and discuss the way that we are 
 Participants: All team members
 
 We briefely met to see the progress of everyones' task.
+
+**Meeting # 16**
 
 *Topic:*
 * Front-end
@@ -241,6 +245,8 @@ We briefely met to see the progress of everyones' task.
 Participants: All team members
 
 Durring this meeting we decided on some front-end features and Daniel implement the seach bar. Afterwards, Connor created the logo for the website and a favicon. We also clarified on how we will implement tags and categories.
+
+**Meeting # 17**
 
 *Topic:*
 * Progress
