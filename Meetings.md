@@ -257,4 +257,4 @@ Durring this meeting we decided on some front-end features and Daniel implement 
 
 Participants: All team members
 
-We quickly disscussed the overall project, we only need to finallise small parts and verfiy that all documentation is completed correctly.
+We quickly disscussed the overall project, we only need to finalise small parts and verfiy that all documentation is completed correctly.
