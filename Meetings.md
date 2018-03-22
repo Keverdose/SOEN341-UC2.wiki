@@ -231,7 +231,7 @@ Participants: All team members
 
 We briefely met to see the progress of everyones' task.
 
-**Meeting # 16**
+**Meeting # 17**
 
 *Topic:*
 * Front-end
@@ -246,7 +246,7 @@ Participants: All team members
 
 Durring this meeting we decided on some front-end features and Daniel implement the seach bar. Afterwards, Connor created the logo for the website and a favicon. We also clarified on how we will implement tags and categories.
 
-**Meeting # 17**
+**Meeting # 18**
 
 *Topic:*
 * Progress
@@ -257,4 +257,4 @@ Durring this meeting we decided on some front-end features and Daniel implement 
 
 Participants: All team members
 
-We quickly disscussed the overall project, we only needed to finallise small parts and add meeting meeting minutes for this
+We quickly disscussed the overall project, we only need to finallise small parts and verfiy that all documentation is completed correctly.
