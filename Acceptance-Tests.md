@@ -25,5 +25,4 @@ Acceptance Test #27: edit posts comments
 
 # Sprint #4
 Acceptance Test #40: Allowing Author to Choose Best Comment as Answer
-![Acceptance Test 40: Allowing Author to Choose Best Comment as Answer]
-(http://cognoman.com/su/acceptancetests/Acceptance_Test_40_Allowing_Author_to_Choose_Best_Comment_as_Answer.png)
+![Acceptance Test 40: Allowing Author to Choose Best Comment as Answer](http://cognoman.com/su/acceptancetests/Acceptance_Test_40_Allowing_Author_to_Choose_Best_Comment_as_Answer.png)
