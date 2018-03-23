@@ -55,7 +55,7 @@
 * As a user, I would like to search through the posts with a search bar on the navbar as opposed to scrolling through them all.
 
 ### [Sort Posts](https://github.com/Keverdose/SOEN341-UC2/issues/69)
-* As a user, I would like to sort the posts by their category or by the highest rated posts
+* As a user, I would like to sort the posts by their category
 
 ### [Add tags](https://github.com/Keverdose/SOEN341-UC2/issues/71)
 * As a user, I would like to have tags that categorize posts within categories to make finding answers easier.
