@@ -36,5 +36,5 @@ Acceptance Test #69: Sort Open Posts
 Acceptance Test #71: Create Tags
 ![Acceptance Test 71: Create Tags](http://cognoman.com/su/acceptancetests/Acceptance_Test_71_Create_Tags.png)
 
-Acceptance Test #84: Create/Edit User Profiles
-![Acceptance Test 84: Create/Edit User Profiles](http://cognoman.com/su/acceptancetests/Acceptance_Test_84_user_profiles.png)
+Acceptance Test #31: Create/Edit User Profiles
+![Acceptance Test 31: Create/Edit User Profiles](http://cognoman.com/su/acceptancetests/Acceptance_Test_84_user_profiles.png)
