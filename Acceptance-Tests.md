@@ -38,3 +38,7 @@ Acceptance Test #71: Create Tags
 
 Acceptance Test #31: Create/Edit User Profiles
 ![Acceptance Test 31: Create/Edit User Profiles](http://cognoman.com/su/acceptancetests/Acceptance_Test_84_user_profiles.png)
+
+Acceptance Test #51: Create a side bar to display related posts to the current posts
+![Acceptance Test 51: Create a side bar to display related posts to the current posts](http://cognoman.com/su/acceptancetests/Acceptance_Test_84_user_profiles.png)
+
