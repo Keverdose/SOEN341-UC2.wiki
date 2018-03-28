@@ -45,5 +45,24 @@
 * Integrate mySQL instead of SQLite
 * Create a block diagram
 
+# Sprint 4
+
+| Names               | GitHub username          | Story Points Assigned  |
+| ------------------- |:------------------:      | -----------:|
+| Conor Geoghegan     | `CogNoman`               | 1   |
+| Daniel Minkin       | `dminkin`                | 6   |
+| Kevin Ye            | `Keverdose`              | 5   |
+| Line Ghanem         | `LineG`                  | 2   |
+| Marc-antoine Dubé   | `marcantoine1`           | 6    |
+| Nadelina Georgieva  | `nadelinageorgieva`      | 2   |
+| Rob Drury           | `RjDrury`                | 2   |
+| Tyler Delaportas    | `TDDEL`                  | 5   |
+
+* Implement front-end
+* Implement tags
+* Implement search bar
+* implement profile
+* Implement side bar
+* Implement Testing for User Stories
 
 

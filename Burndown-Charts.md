@@ -12,4 +12,4 @@
 
 # Burndown Chart Sprint #4
 
-[[images/Sprin4.png]]
+[[images/Sprint4.png]]
