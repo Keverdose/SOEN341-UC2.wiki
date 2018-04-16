@@ -45,7 +45,7 @@
 
 ### [Edit Profile](https://github.com/Keverdose/SOEN341-UC2/issues/31)
 * As a user, I'd like to edit my profile at anytime.
-## Link to [4+1 Logical View of Edit Profile User Story](http://cognoman.com/su/logicalview__1_.png)
+* Link to [4+1 Logical View of Edit Profile User Story](http://cognoman.com/su/logicalview__1_.png)
 
 
 ### [Sidebar](https://github.com/Keverdose/SOEN341-UC2/issues/51)
