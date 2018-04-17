@@ -31,10 +31,10 @@
 * As a user, I would like to be able to recover my password.
 
 
-### [Able to vote upon an answer](https://github.com/Keverdose/SOEN341-UC2/issues/40)
+### [Able to vote upon an answer](https://github.com/Keverdose/SOEN341-UC2/issues/22)
 * As a user I would like other people to be able to rate what they think is the best answer, so that I can test it first and then I would like to say which answer worked for me since it might not be the one with the highest rating.
 
-### [Able to select correct answer](https://github.com/Keverdose/SOEN341-UC2/issues/31)
+### [Able to select correct answer](https://github.com/Keverdose/SOEN341-UC2/issues/40)
 * As a user and an author of a post, I would like to be able to select which answer fixed my issue.
 
 ### [Navigate website](https://github.com/Keverdose/SOEN341-UC2/issues/51)
